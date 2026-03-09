@@ -1,0 +1,59 @@
+task 1 Библиотека Numpy, Массивы https://regular-car-940.notion.site/Numpy-e9957345397642aea8d272769c219da4
+
+task 2 Операции с массивами      https://regular-car-940.notion.site/bac45f55fd9e4844b7030c81e3a0732c
+
+task 3 Пример с матрицами        https://regular-car-940.notion.site/1f5dc94b5dcb48e1832354797a307046
+
+task 4 Работа с формой массива   https://regular-car-940.notion.site/4815fa231386457daed575ac45d2c027
+
+task 5 Объединение массивов      https://regular-car-940.notion.site/4e331f5f61454a019f0cdb67eb9ce207
+
+task 6 Библиотека Pandas         https://regular-car-940.notion.site/Pandas-cd8b301067a14fdba877876da41bc6fd
+файлы Pandas.ipynb
+      data.csv
+
+task 7 Чтение и запись данных    https://regular-car-940.notion.site/cfc4ebfba0544df0a656fa8159ad2d80
+файл Student_bucketing.csv
+
+task 8 Очистка данных            https://regular-car-940.notion.site/0198ed6b0e5f40d789998bf0a7401d02
+файл Таблица для ДЗ.csv
+
+task 9 Работа с файлами DataFrame https://regular-car-940.notion.site/DataFrame-b1dae83bb3af48f6ba11432415a290e2
+файл titanic.csv
+
+task 10 Работа с файлами DataFrame
+        продолжение
+
+task 11 Введение в GroupBy       https://regular-car-940.notion.site/GroupBy-007fe8971d214dac854dad550141e859
+
+task 12 Функция reset_index      https://regular-car-940.notion.site/reset_index-2109ed493eb94976a5232f92b4194caa
+файл ДЗ_pandas.csv
+
+task 13 Удаление столбцов        https://regular-car-940.notion.site/94840c5d22cd402489924cb2aae500ff?pvs=74
+
+task 14 Проект: Анализ данных обзоров вин
+файл winemag-data_first150k.csv
+
+task 15 Проект: Анализ данных обзоров вин
+файл CSE_student_performances.csv
+
+task 16 Введение в Matplotlib для визуализации данных https://regular-car-940.notion.site/Matplotlib-e0fde68e0a6340f18491aa06b2c93623
+файл Matplotlib.ipynb
+
+task 17 Настройка графика        https://regular-car-940.notion.site/01ab5dd5806845dd9519ee203b3d3a6d
+интреграция списка с numpy через pandos в plt
+
+task 18 Анализ датасета Iris с использованием Matplotlib в Python
+
+task 19 Продолжение файл coffee_sales_data.csv
+
+task 20 Библиотека Seaborn       https://regular-car-940.notion.site/Seaborn-af0aef044c144003901591bfc3246ecb
+
+task 21 Мини проект - 6
+файл mini-project-questions.ipynb
+
+task 22 Парсинг
+
+task 23 Парсинг(Часть 2)
+
+task 24 Парсинг(Часть 3)
